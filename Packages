@@ -1,21 +1,21 @@
 Package: folio-chord
-Version: 0.5.0
+Version: 0.6.0
 Architecture: all
 Maintainer: Folio Studio <folio@localhost>
-Installed-Size: 1100
-Depends: python3 (>= 3.10), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-libav, python3-mutagen, librsvg2-common
+Installed-Size: 1176
+Depends: python3 (>= 3.10), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-libav, gstreamer1.0-gtk3, python3-mutagen, librsvg2-common
 Recommends: gstreamer1.0-plugins-ugly, gstreamer1.0-plugins-bad, mkvtoolnix, gir1.2-secret-1, gstreamer1.0-pulseaudio | gstreamer1.0-pipewire, wodim, genisoimage, eject, fonts-crosextra-carlito
-Filename: ./folio-chord_0.5.0_all.deb
-Size: 162700
-MD5sum: 5f217738fc11180ae560c8222a63680e
-SHA1: e57ad1b53c2c3f4b43f83dee1d89821515542686
-SHA256: 4bced540c3e419bbbcf7aa95a750f13116de19098e65773ba621c628b63f5ccd
+Filename: ./folio-chord_0.6.0_all.deb
+Size: 174408
+MD5sum: e287c10119722d8f07abd77021426331
+SHA1: 60b697d5e225d77c50c6b8a26a043f80e2cf5b57
+SHA256: 899b7940b42e8e7d40771caa6cc7cd968618a72a8dad62c79bf35426107829aa
 Section: sound
 Priority: optional
-Description: music player for music, internet radio and podcasts
+Description: music player for music, videos, internet radio and podcasts
  Folio Chord is a music player in the manner of the classic iTunes: a library
  of your music folders with the column browser, list, album list and grid
- views, playlists and Smart Playlists, ratings, Get Info, the status display,
+ views, playlists and Smart Playlists, movies, TV shows and music videos, ratings, Get Info, the status display,
  Mini Player, equalizer and visualizer. Internet radio comes from the
  radio-browser.info directory, podcasts from Apple's public podcast directory
  or Podcast Index. Audio CDs can be imported (with track names from
@@ -28,9 +28,9 @@ Architecture: all
 Maintainer: Folio Studio <folio@localhost>
 Filename: ./folio-cork_0.7.0_all.deb
 Size: 944
-MD5sum: be55933e7529a07479f64f9c43ec14c0
-SHA1: ff8084587ee89e278168cd6488d2ee1f175d8a2d
-SHA256: 25b0a012b202a45caf255312c21b00d51738c02b361789f87c609d23b65b2bac
+MD5sum: a741f81f02ece4e7bab48842fc9fe1c3
+SHA1: bedb490df8d803f9f1b509131678c57fff5ecdf6
+SHA256: 06ce64a117c2e4aff2b4265b6795ed55d7192b4b888ff63a85d8ac4ec036585b
 Section: oldlibs
 Priority: optional
 Description: Folio Cork has been discontinued
@@ -152,9 +152,9 @@ Architecture: all
 Maintainer: Folio Studio <folio@localhost>
 Filename: ./folio-post_0.7.0_all.deb
 Size: 956
-MD5sum: 7c4b3515a20d7e1ee61a9b045b1c0a00
-SHA1: a30947e76dde427d760a114ebc3f3980171aa492
-SHA256: 73f1784545fc1c660da8eb8586fecc62d185cb701cc94d7ae0daffb9f63dbadb
+MD5sum: 6754c59de385ce3be0eb3d7f724d85fc
+SHA1: 80d0a046b4316a8c68d5c9e6b48df7be54ab2d3b
+SHA256: 46109c969ef613b232729dc326d52f00d5dbb181d7494a120d9bbae5013632b1
 Section: oldlibs
 Priority: optional
 Description: Folio Post has been discontinued
@@ -250,16 +250,16 @@ Description: ribbon presentation program
  lossless: whatever it doesn't understand is saved back untouched.
 
 Package: folio-studio
-Version: 1.29.3
+Version: 1.30.0
 Architecture: all
 Maintainer: Folio Studio <folio@localhost>
-Depends: folio-fonts (>= 1.0.0-1), folio-page (>= 2.40.1), folio-sheet (>= 0.24.0), folio-show (>= 0.13.0), folio-draw (>= 1.15.1), folio-gable (>= 2.10.1), folio-chord (>= 0.5.0), folio-reel (>= 0.18.2)
-Breaks: folio-suite (<< 1.29.3)
-Filename: ./folio-studio_1.29.3_all.deb
+Depends: folio-fonts (>= 1.0.0-1), folio-page (>= 2.40.1), folio-sheet (>= 0.24.0), folio-show (>= 0.13.0), folio-draw (>= 1.15.1), folio-gable (>= 2.10.1), folio-chord (>= 0.6.0), folio-reel (>= 0.18.2)
+Breaks: folio-suite (<< 1.30.0)
+Filename: ./folio-studio_1.30.0_all.deb
 Size: 3940
-MD5sum: 1eee06e31f87d883b63c826dcd94dd2d
-SHA1: b267d8a64afaaee04036fd03382e0f14cc836cfe
-SHA256: 39fe2db034c4d6269d2968e05b3d42aa53408e6d91d4549c8de1bcca6a0040c1
+MD5sum: ce0270023ef7346e0eed78beaab6311e
+SHA1: 6602e7a1a8b5b701ec25f0f4e5136cb8c0dee329
+SHA256: be468b8ff76ff616e45fbc35197218f70d1d87f93a6a0aec2a605a56e81f84c2
 Section: metapackages
 Priority: optional
 Description: Folio Studio: Page, Sheet, Show, Draw, Gable, Chord and Reel
@@ -270,15 +270,15 @@ Description: Folio Studio: Page, Sheet, Show, Draw, Gable, Chord and Reel
  the normal Software Updater.
 
 Package: folio-suite
-Version: 1.29.3
+Version: 1.30.0
 Architecture: all
 Maintainer: Folio Studio <folio@localhost>
-Depends: folio-studio (>= 1.29.3)
-Filename: ./folio-suite_1.29.3_all.deb
-Size: 3408
-MD5sum: 97598934ff5abb1c6997d001e150fcd2
-SHA1: c979775db907482b201cfc25472b94fae8f1a293
-SHA256: d5ea4c7918d0ed53e21155c6e70e819ffa11dca8dd2e0988b9aa83dc834e23ab
+Depends: folio-studio (>= 1.30.0)
+Filename: ./folio-suite_1.30.0_all.deb
+Size: 3412
+MD5sum: 8b7c08de54260d1d107d3cd921fbb953
+SHA1: 240560ce871d3b5eb725be01c7d818fce8336928
+SHA256: 2e39dc46424d00d6159ad6fa37b89958641f17f5d57dddcaa2792f8b1cce29e0
 Section: metapackages
 Priority: optional
 Description: transitional package: Folio Suite is now Folio Studio

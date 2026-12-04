@@ -1,13 +1,13 @@
 Origin: Folio
 Label: Folio Studio
 Suite: stable
-Version: 1.29.3
-Date: Sat, 28 Nov 2026 17:49:29 UTC
+Version: 1.30.0
+Date: Fri, 04 Dec 2026 11:20:15 UTC
 Architectures: amd64 all
 Description: Folio Studio packages
 MD5Sum:
- e6c3f8c4202715d9ca925b9161a98bce 14559 Packages
- cbbecdcaa4a3c01efd03cf25137e8fcf 5373 Packages.gz
+ c00d41aef32505b7bb31fff9b7ca4e48 14621 Packages
+ 27e48780a66646d2cf049ac7ce2a412e 5392 Packages.gz
 SHA256:
- ca3bceff6456441791858fda4bd424b9b26df045062aaead6b8c10106a2da7d2 14559 Packages
- f0b4c32cef68fc5af5f2fd187daa172ee6d3bd5225190346c15a77dc15210f92 5373 Packages.gz
+ 2824577d205f05b8ca0dc18586e36bd65249c08dfd7ae4917a94db1b7d65f66a 14621 Packages
+ 56fe2b8b14779903150df7fb9e4160e274d9e8dc1ff30c65a6bb73fe4052aa2e 5392 Packages.gz
