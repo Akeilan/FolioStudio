@@ -36,6 +36,20 @@ the online package source, https://akeilan.github.io/FolioStudio/ (GitHub Pages,
 branch). From then on new versions arrive through the Software Updater. If that address can't be
 reached at install time, the local copy is kept alongside it until the next run.
 
+## Fedora
+
+```
+curl -fsSLO https://akeilan.github.io/FolioStudio/install-folio-fedora.sh
+bash install-folio-fedora.sh               # install or update
+bash install-folio-fedora.sh --check       # what works, what's missing
+bash install-folio-fedora.sh --uninstall   # take the apps off again
+```
+
+The script installs what the apps need with dnf, offers to enable RPM Fusion (Reel's MP4 export,
+recording and rendering need its x264), then installs the same packages the Ubuntu source holds,
+after checking them against Folio Studio's signing key. Running it again updates. It doesn't work
+on image-based Fedora (Kinoite, Silverblue), and Fedora isn't one of the release test machines.
+
 ## Windows
 
 `windows/` builds all seven apps into one MSI for Windows 10 and 11 (64-bit), on a Windows PC with
