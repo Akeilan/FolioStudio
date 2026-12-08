@@ -1,0 +1,8 @@
+# Music Player 0.7: the BPSS rename. The window, Window menu and About say Music Player; the Chordamp look
+# is Classic; Cover Flow is Carousel; Turn On Match (a vendor's service name, never available here) is gone.
+menu:_Help > About Folio Chord
+menu:_Store > Turn On Match
+menu:_View > Look > Chordamp
+menu:_View > as Cover Flow
+menu:_Window > Folio Chord
+window:Folio Chord
