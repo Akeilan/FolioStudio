@@ -1,0 +1,54 @@
+# Spreadsheet 0.25: the BPSS rename. Each of these is still there under a name that is not a vendor's
+# product name: PivotTable -> Pivot Table, PivotChart -> Pivot Chart, SmartArt -> Diagram, WordArt -> Text Art,
+# and the window says Spreadsheet.
+button:Move PivotTable
+button:PivotChart
+button:PivotTable
+button:PivotTable Styles
+button:Recommended PivotTables
+button:SmartArt
+button:WordArt
+control:Move PivotTable [pivot-move]
+control:PivotChart [pivot-chart]
+control:Recommended PivotTables [recommended-pivots]
+control:SmartArt [smartart]
+ribbon:Design > PivotTable Style Options
+ribbon:Design > PivotTable Styles
+ribbon:Insert > PivotChart [pivot-chart]
+ribbon:Insert > Recommended PivotTables [recommended-pivots]
+ribbon:Insert > SmartArt [smartart]
+ribbon:PivotTable Analyze
+ribbon:PivotTable Analyze > +/- Buttons [pivot-expand-buttons]
+ribbon:PivotTable Analyze > Actions
+ribbon:PivotTable Analyze > Active Field
+ribbon:PivotTable Analyze > Calculations
+ribbon:PivotTable Analyze > Change Data Source [pivot-change-source]
+ribbon:PivotTable Analyze > Collapse Field [pivot-collapse]
+ribbon:PivotTable Analyze > Data
+ribbon:PivotTable Analyze > Drill Down [pivot-drill-down]
+ribbon:PivotTable Analyze > Drill Up [pivot-drill-up]
+ribbon:PivotTable Analyze > Expand Field [pivot-expand]
+ribbon:PivotTable Analyze > Field Headers [pivot-field-headers]
+ribbon:PivotTable Analyze > Field List [pivot-field-list]
+ribbon:PivotTable Analyze > Field Settings [pivot-field-settings]
+ribbon:PivotTable Analyze > Fields, Items, & Sets [pivot-calculated]
+ribbon:PivotTable Analyze > Filter
+ribbon:PivotTable Analyze > Filter Connections [filter-connections]
+ribbon:PivotTable Analyze > Group
+ribbon:PivotTable Analyze > Group Field [pivot-group-field]
+ribbon:PivotTable Analyze > Group Selection [pivot-group]
+ribbon:PivotTable Analyze > Insert Slicer [insert-slicer]
+ribbon:PivotTable Analyze > Insert Timeline [insert-timeline]
+ribbon:PivotTable Analyze > Move PivotTable [pivot-move]
+ribbon:PivotTable Analyze > OLAP Tools [pivot-olap]
+ribbon:PivotTable Analyze > PivotChart [pivot-chart]
+ribbon:PivotTable Analyze > PivotTable
+ribbon:PivotTable Analyze > Recommended PivotTables [recommended-pivots]
+ribbon:PivotTable Analyze > Relationships [pivot-relationships]
+ribbon:PivotTable Analyze > Show
+ribbon:PivotTable Analyze > Tools
+ribbon:PivotTable Analyze > Ungroup [pivot-ungroup]
+ribbon:PivotTable Analyze > pivot-options [pivot-options]
+ribbon:PivotTable Analyze > pivot-refresh [pivot-refresh]
+ribbon:Shape Format > WordArt Styles
+window:Folio Sheet
