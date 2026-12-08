@@ -17,7 +17,7 @@
 # past fourteen green suites: every one of those suites was written for the rewrite.
 set -u
 HERE="$(cd "$(dirname "$0")/.." && pwd)"
-PKG="${1:?package name, e.g. folio-reel}"
+PKG="${1:?package name, e.g. bpss-video}"
 SRC="${2:?the source tree of the app}"
 NEW="${3:?the candidate .deb}"
 OLD="${4:-}"
@@ -30,11 +30,11 @@ trap 'rm -rf "$WORK"' EXIT
   echo "X4-05: $PKG has no tests/run_installed.sh, so it cannot be driven; skipped." >&2; exit 0; }
 
 if [ -z "$OLD" ]; then
-  PUB="${FOLIO_PUBLISHED:-}"
+  PUB="${BPSS_PUBLISHED:-}"
   if [ -z "$PUB" ]; then
     PUB="$WORK/published"
     git clone -q --depth 1 --branch gh-pages \
-      "${FOLIO_STUDIO_PAGES_REMOTE:-https://github.com/Akeilan/FolioStudio}" "$PUB" >/dev/null 2>&1 || true
+      "${BPSS_STUDIO_PAGES_REMOTE:-https://github.com/Akeilan/FolioStudio}" "$PUB" >/dev/null 2>&1 || true
   fi
   OLD="$(ls "$PUB"/${PKG}_*.deb 2>/dev/null | head -1)"
 fi
@@ -48,8 +48,9 @@ pgrep -x Xvfb -a | grep -q ":$XD " || {
 
 dump() {   # dump <deb> <out.json> <source tree to drive it with>
   local deb="$1" out="$2" src="$3"
-  local want
+  local want name
   want="$(dpkg-deb -f "$deb" Version 2>/dev/null)"
+  name="$(dpkg-deb -f "$deb" Package 2>/dev/null)"   # the app it replaces may have had another name
   [ -n "$want" ] || { echo "X4-05: $deb is not a package" >&2; return 2; }
   rm -rf "$M/tmp/surface"; mkdir -p "$M/tmp/surface/t"
   cp -r "$src"/tests/* "$M/tmp/surface/t/" 2>/dev/null
@@ -66,11 +67,11 @@ dump() {   # dump <deb> <out.json> <source tree to drive it with>
   # in place, and comparing an app with itself passes every time (which is the whole fault this
   # check exists to catch)
   local got
-  got="$(chroot "$M" dpkg-query -W -f='${Version}' "$PKG" 2>/dev/null)"
+  got="$(chroot "$M" dpkg-query -W -f='${Version}' "$name" 2>/dev/null)"
   [ "$got" = "$want" ] || {
-    echo "X4-05: wanted $PKG $want installed, found '${got:-nothing}'" >&2; return 2; }
+    echo "X4-05: wanted $name $want installed, found '${got:-nothing}'" >&2; return 2; }
   rm -f "$M/tmp/surface/out.json"
-  chroot "$M" bash -c "cd /tmp/surface/t && SURFACE_APP='$PKG $want' SURFACE_OUT=/tmp/surface/out.json \
+  chroot "$M" bash -c "cd /tmp/surface/t && SURFACE_APP='$name $want' SURFACE_OUT=/tmp/surface/out.json \
      DISPLAY=:$XD UI_TIMEOUT=${SURFACE_TIMEOUT:-240} sh run_installed.sh /tmp/surface/t/surface.py" \
      2>&1 | grep -E "^surface:|Traceback" | head -3
   [ -s "$M/tmp/surface/out.json" ] || { echo "X4-05: $PKG $want wrote down no surface" >&2; return 2; }

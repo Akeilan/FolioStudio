@@ -1,25 +1,23 @@
 #!/bin/bash
-# X2-02: the code the GTK apps share lives once, in folio-suite/shared (and the theme checker in
-# folio-suite/tests). This copies it into each app's tree; --check only reports copies that differ.
-#   sync_shared.sh [--check]     app trees default to the folders next to folio-suite
+# X2-02: the code the GTK apps share lives once, in this repository's shared/ (and the theme
+# checker in tests/). This copies it into each app's tree; --check only reports copies that differ.
+#   sync_shared.sh [--check]     app trees default to the bpss-* folders next to this repository
 HERE="$(cd "$(dirname "$0")/.." && pwd)"
-ROOT="${FOLIO_SRC:-$(dirname "$HERE")}"
+ROOT="${BPSS_SRC:-$(dirname "$HERE")}"
 CHECK=0; [ "$1" = "--check" ] && CHECK=1
 # shared file -> where it goes in each app
 declare -A RIBBON=(
-  [folio-writer]=app/folio/ribbon.py
-  [folio-sheets]=app/folio_sheets/ribbon.py
-  [folio-deliver]=app/folio_deliver/ribbon.py
-  [folio-draw]=folio_draw/suiteribbon.py
-  [folio-reel]=app/folio_reel/ribbon.py
+  [bpss-writer]=app/bpss_writer/ribbon.py
+  [bpss-sheet]=app/bpss_sheet/ribbon.py
+  [bpss-slides]=app/bpss_slides/ribbon.py
+  [bpss-video]=app/bpss_video/ribbon.py
 )
 declare -A PKG=(
-  [folio-writer]=app/folio
-  [folio-sheets]=app/folio_sheets
-  [folio-deliver]=app/folio_deliver
-  [folio-draw]=folio_draw
-  [folio-chord]=app/folio_chord
-  [folio-reel]=app/folio_reel
+  [bpss-writer]=app/bpss_writer
+  [bpss-sheet]=app/bpss_sheet
+  [bpss-slides]=app/bpss_slides
+  [bpss-music]=app/bpss_music
+  [bpss-video]=app/bpss_video
 )
 bad=0
 put() {  # src dst
@@ -33,21 +31,22 @@ for app in "${!RIBBON[@]}"; do
   [ -d "$ROOT/$app" ] && put "$HERE/shared/ribbon.py" "$ROOT/$app/${RIBBON[$app]}"
 done
 # K3-08: Cork diagrams inside documents
-for app in folio-writer folio-sheets folio-deliver; do
+for app in bpss-writer bpss-sheet bpss-slides; do
   [ -d "$ROOT/$app" ] && put "$HERE/shared/corkembed.py" "$ROOT/$app/${PKG[$app]}/corkembed.py"
 done
 # X3-03: KeyTips, ScreenTips and light/dark detection, one copy for the apps that share the ribbon
-for app in folio-writer folio-sheets folio-deliver folio-reel; do
+for app in bpss-writer bpss-sheet bpss-slides bpss-video; do
   [ -d "$ROOT/$app" ] || continue
   put "$HERE/shared/keytips.py" "$ROOT/$app/${PKG[$app]}/keytips.py"
   put "$HERE/shared/screentips.py" "$ROOT/$app/${PKG[$app]}/screentips.py"
 done
-for app in folio-sheets folio-deliver folio-draw folio-chord folio-reel; do
+for app in bpss-sheet bpss-slides bpss-music bpss-video; do
   [ -d "$ROOT/$app" ] || continue
   put "$HERE/shared/appearance.py" "$ROOT/$app/${PKG[$app]}/appearance.py"
 done
 for app in "${!PKG[@]}"; do
   [ -d "$ROOT/$app" ] || continue
+  put "$HERE/shared/bpss_os.py" "$ROOT/$app/${PKG[$app]}/bpss_os.py"
   put "$HERE/shared/fontfix.py" "$ROOT/$app/${PKG[$app]}/fontfix.py"
   [ -f "$ROOT/$app/tests/themecheck.py" ] && put "$HERE/tests/themecheck.py" "$ROOT/$app/tests/themecheck.py"
 done

@@ -1,0 +1,31 @@
+# Word Processor 2.41: the BPSS rename. Each of these is still there under a new name that is not a
+# vendor's product name: Immersive Reader -> Focus Reader, SmartArt -> Diagram, WordArt -> Text Art,
+# and the window says Word Processor.
+button:Close Immersive Reader
+button:SmartArt
+button:WordArt
+control:Close Immersive Reader [close-immersive]
+control:SmartArt
+ribbon:Immersive Reader
+ribbon:Immersive Reader > Close
+ribbon:Immersive Reader > Close Immersive Reader [close-immersive]
+ribbon:Immersive Reader > Immersive Reader
+ribbon:Immersive Reader > Read Aloud [read-aloud]
+ribbon:Immersive Reader > Syllables
+ribbon:Immersive Reader > Text Spacing
+ribbon:Insert > SmartArt
+ribbon:Shape Format > WordArt Styles
+ribbon:SmartArt Design
+ribbon:SmartArt Design > Add Bullet
+ribbon:SmartArt Design > Create Graphic
+ribbon:SmartArt Design > Demote
+ribbon:SmartArt Design > Layouts
+ribbon:SmartArt Design > Move Down
+ribbon:SmartArt Design > Move Up
+ribbon:SmartArt Design > Promote
+ribbon:SmartArt Design > Reset
+ribbon:SmartArt Design > Reset Graphic
+ribbon:SmartArt Design > Right to Left
+ribbon:SmartArt Design > SmartArt Styles
+ribbon:SmartArt Design > Text Pane
+window:Folio Page

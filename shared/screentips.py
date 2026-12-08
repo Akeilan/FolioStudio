@@ -157,9 +157,10 @@ TIPS = {
     "Arrange All": "Stack your open windows so you can see them all at once.",
     "Switch Windows": "Quickly switch to another open window.",
     "Help": "Get help on using the program.",
+    "About": "The version of this program and its licence.",
     "Text Effects and Typography": "Add a visual effect to your text, such as a shadow or "
                                    "an outline.",
-    "WordArt": "Add an artistic touch to your document using a WordArt text box.",
+    "Text Art": "Add an artistic touch with a styled text box.",
     "Quick Parts": "Insert reusable pieces of content, including fields, document "
                    "properties, and pre-formatted snippets you create.",
     "Signature Line": "Insert a signature line that specifies who must sign.",

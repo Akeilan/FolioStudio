@@ -9,8 +9,8 @@ set -u
 m=${1:?machine, e.g. /srv/jammy}
 OLD=${2:?the previous build folder}
 NEW=${3:?the new build folder}
-OLDRUN=$(ls "$OLD"/folio-studio-*-installer.run | head -1)
-NEWRUN=$(ls "$NEW"/folio-studio-*-installer.run | head -1)
+OLDRUN=$(ls "$OLD"/bpss-*-installer.run | head -1)
+NEWRUN=$(ls "$NEW"/bpss-*-installer.run | head -1)
 /home/claude/mounts.sh >/dev/null 2>&1
 rm -rf "$m/tmp/upcheck"; mkdir -p "$m/tmp/upcheck/site"
 cp "$OLDRUN" "$m/tmp/upcheck/old.run"
@@ -37,22 +37,22 @@ judge() {   # how: every package installed is at the new version; discontinued o
       echo "FAIL $1: $p is $have, the new source has $want"; fails=$((fails+1))
     fi
   done < $U/want.txt
-  studio=$(dpkg-query -W -f="\${Version}" folio-studio 2>/dev/null)
-  echo "$1: folio-studio $studio, $(ls /usr/share/applications | grep -c "^org.folio") app menu entries"
+  studio=$(dpkg-query -W -f="\${Version}" bpss 2>/dev/null)
+  echo "$1: bpss $studio, $(ls /usr/share/applications | grep -c "^org.bpss") app menu entries"
 }
 clean() { sh $U/new.run --remove >/dev/null 2>&1; sh $U/old.run --remove >/dev/null 2>&1; }
 # (a) the Software Updater
 clean
 sh $U/old.run >$U/old.log 2>&1 || { echo "FAIL the old installer"; tail -3 $U/old.log; }
-echo "before: folio-studio $(dpkg-query -W -f="\${Version}" folio-studio 2>/dev/null)"
-cp $U/site/folio-studio-archive-keyring.gpg /usr/share/keyrings/folio-upcheck.gpg
-echo "deb [signed-by=/usr/share/keyrings/folio-upcheck.gpg] file:$U/site ./" > /etc/apt/sources.list.d/folio-upcheck.list
+echo "before: bpss $(dpkg-query -W -f="\${Version}" bpss 2>/dev/null)"
+cp $U/site/bpss-archive-keyring.gpg /usr/share/keyrings/bpss-upcheck.gpg
+echo "deb [signed-by=/usr/share/keyrings/bpss-upcheck.gpg] file:$U/site ./" > /etc/apt/sources.list.d/bpss-upcheck.list
 # only the new source is read: the online one is what is being replaced
 apt-get update -qq -o Dir::Etc::sourcelist=/dev/null -o Dir::Etc::sourceparts=- \
   -o Dir::Etc::SourceParts=/etc/apt/sources.list.d >/dev/null 2>&1
 apt-get -y -q -o Dir::Etc::sourcelist=/dev/null full-upgrade >$U/up.log 2>&1 || { echo "FAIL full-upgrade"; tail -5 $U/up.log; }
 judge updater
-rm -f /etc/apt/sources.list.d/folio-upcheck.list /usr/share/keyrings/folio-upcheck.gpg
+rm -f /etc/apt/sources.list.d/bpss-upcheck.list /usr/share/keyrings/bpss-upcheck.gpg
 # (b) the installer over the old Studio
 clean
 sh $U/old.run >$U/old.log 2>&1

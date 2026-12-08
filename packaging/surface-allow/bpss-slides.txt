@@ -1,0 +1,24 @@
+# Presentations 0.14: the BPSS rename. Each of these is still there under a new name that is not a
+# vendor's product name: SmartArt -> Diagram, WordArt -> Text Art, Cameo -> Live Camera, Office Theme -> Basic,
+# and the window says Presentations.
+button:Cameo
+button:Office Theme
+button:SmartArt
+button:WordArt
+control:Cameo [insert-cameo]
+control:Office Theme [theme:Office Theme]
+control:SmartArt [insert-smartart]
+control:WordArt [wordart]
+ribbon:Design > Office Theme [theme:Office Theme]
+ribbon:Insert > Cameo [insert-cameo]
+ribbon:Insert > SmartArt [insert-smartart]
+ribbon:Insert > WordArt [wordart]
+ribbon:Shape Format > WordArt Styles
+ribbon:SmartArt Design
+ribbon:SmartArt Design > Create Graphic
+ribbon:SmartArt Design > Layouts
+ribbon:SmartArt Design > Reset
+ribbon:SmartArt Design > Reset Graphic [smartart:reset]
+ribbon:SmartArt Design > SmartArt Styles
+ribbon:SmartArt Design > Text Pane [smartart:pane]
+window:Folio Show

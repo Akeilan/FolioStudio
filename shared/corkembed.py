@@ -2,7 +2,7 @@
 
 A diagram is an ordinary PNG picture that also carries the whole Cork drawing in a private
 chunk ("foLK"). The apps keep picture bytes as they are, so the drawing travels inside the
-document (and Office shows the picture). Double-clicking such a picture opens it in Folio Cork;
+document (and Office shows the picture). Double-clicking such a picture opens it in the diagram app (Cork, discontinued);
 each save there writes the PNG back and the app swaps the new picture in.
 Pasting: Cork's Copy puts a plain picture on the clipboard and leaves the same picture, with the
 drawing, as clipboard.png in its settings folder; when the two match, the app pastes that file.
@@ -45,7 +45,7 @@ def png_size(data):
 
 
 def cork_config_dir():
-    d = os.environ.get("FOLIO_CONFIG_DIR")
+    d = os.environ.get("BPSS_CONFIG_DIR")
     if d:
         return d
     base = os.environ.get("XDG_CONFIG_HOME") or os.path.join(os.path.expanduser("~"), ".config")
@@ -95,8 +95,8 @@ def clipboard_diagram(pixbuf):
 
 
 def cork_command():
-    """How to start Folio Cork, or None when it isn't installed."""
-    exe = os.environ.get("FOLIO_CORK") or shutil.which("folio-cork")
+    """How to start the diagram app (Cork, discontinued), or None when it isn't installed."""
+    exe = os.environ.get("BPSS_CORK") or shutil.which("folio-cork")
     if not exe:
         for p in ("/usr/bin/folio-cork", "/usr/local/bin/folio-cork"):
             if os.path.exists(p):
@@ -104,7 +104,7 @@ def cork_command():
     return [exe] if exe else None
 
 
-NOT_INSTALLED = "Folio Cork isn't installed, so the diagram can't be edited. It still shows as a picture."
+NOT_INSTALLED = "The diagram app isn't installed, so the diagram can't be edited. It still shows as a picture."
 
 
 class Editing:
@@ -114,7 +114,7 @@ class Editing:
     def __init__(self, data, on_change, on_close=None, name="Diagram"):
         from gi.repository import GLib
         self.GLib = GLib
-        self.dir = tempfile.mkdtemp(prefix="folio-diagram-")
+        self.dir = tempfile.mkdtemp(prefix="bpss-diagram-")
         self.path = os.path.join(self.dir, "%s.png" % name)
         with open(self.path, "wb") as fh:
             fh.write(data)
@@ -173,5 +173,5 @@ def edit(data, on_change, message, on_close=None, name="Diagram"):
     try:
         return Editing(data, on_change, on_close, name)
     except OSError as e:
-        message("Folio Cork couldn't be started: %s" % e)
+        message("The diagram app couldn't be started: %s" % e)
         return None

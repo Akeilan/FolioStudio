@@ -1,4 +1,4 @@
-# Clipboard chain, step 3 (Folio Sheets, as FOLIO_TEST_SCRIPT): paste the picture Draw copied,
+# Clipboard chain, step 3 (Spreadsheet, as BPSS_TEST_SCRIPT): paste the picture Paint copied,
 # then copy a range and read back the HTML table other programs get.
 import os
 import time
@@ -32,7 +32,7 @@ b = win.book
 g.select_range((1, 1, 1, 1), (1, 1))
 win.run("paste")
 objs = b.objects(0)
-check("Sheets pastes Draw's picture as a picture", len(objs) == 1 and objs[0]["kind"] == "picture", objs)
+check("Spreadsheet pastes Paint's picture as a picture", len(objs) == 1 and objs[0]["kind"] == "picture", objs)
 got = b.picture_bytes(0, 0) if objs else None
 size = None
 if got:

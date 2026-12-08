@@ -1,0 +1,5 @@
+Basic Productivity Software Suite (BPSS)
+Copyright (c) 2026 BPSS contributors. MIT License; see LICENSE.
+
+This repository ships the bpss metapackage, its installer and test tools. It contains no
+third-party code. Each app's package lists what it ships in /usr/share/doc/<package>/NOTICE.
