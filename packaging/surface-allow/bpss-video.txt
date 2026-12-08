@@ -1,0 +1,2 @@
+# Video Editor 0.19: the BPSS rename. The window now says Video Editor.
+window:Folio Reel
