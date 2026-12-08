@@ -1,23 +1,23 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Origin: Folio
-Label: Folio Studio
+Origin: BPSS
+Label: Basic Productivity Software Suite
 Suite: stable
-Version: 1.30.0
-Date: Fri, 04 Dec 2026 11:20:15 UTC
+Version: 2.0.0
+Date: Tue, 08 Dec 2026 21:01:54 UTC
 Architectures: amd64 all
-Description: Folio Studio packages
+Description: Basic Productivity Software Suite packages
 MD5Sum:
- c00d41aef32505b7bb31fff9b7ca4e48 14621 Packages
- 27e48780a66646d2cf049ac7ce2a412e 5392 Packages.gz
+ 1b4d52c24105c740d5e78ac34dcea791 11155 Packages
+ 6e04cc562db0a549bf27aa44b79814b7 4249 Packages.gz
 SHA256:
- 2824577d205f05b8ca0dc18586e36bd65249c08dfd7ae4917a94db1b7d65f66a 14621 Packages
- 56fe2b8b14779903150df7fb9e4160e274d9e8dc1ff30c65a6bb73fe4052aa2e 5392 Packages.gz
+ d5a23b2bdeb40985aa17ca673ac0e88b31f4f6cde419984a23a765ab9821fdd5 11155 Packages
+ 6c8a8e3841871475f8109b4ad5335c9212bba09a1d1d72cf9d175e66367e751c 4249 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQUT6AZ1f30xrqV6Pz6Yk1ScrB/HQUCaxKh7wAKCRD6Yk1ScrB/
-HQGgAP9LHnQDbWSx/nTupV17xhiacPohU20RYj4lkUvVYK9FYQEAzUY696I8/JoA
-40mQr44umbRpK4rIGkI2w9qc9FhnHwY=
-=Dpem
+iHUEARYKAB0WIQRVqRepWiXkfB5XApVcr6XBo0hOGgUCaxhwQgAKCRBcr6XBo0hO
+GooFAQD2E6MLvZBjfOUBhyU4+8EvIDKRFD73UIKAlShmBp4rKgD/ViYQKYJJQr0h
+MFX3Ollv5wDvnwEDuKs+vnL5W0SSYAI=
+=aQSK
 -----END PGP SIGNATURE-----

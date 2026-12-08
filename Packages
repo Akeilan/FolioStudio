@@ -1,74 +1,111 @@
-Package: folio-chord
-Version: 0.6.0
+Package: bpss
+Version: 2.0.0
 Architecture: all
-Maintainer: Folio Studio <folio@localhost>
-Installed-Size: 1176
+Maintainer: BPSS contributors
+Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.41.0), bpss-sheet (>= 0.25.0), bpss-slides (>= 0.14.0), bpss-paint (>= 1.16.0), bpss-model (>= 2.11.0), bpss-music (>= 0.7.0), bpss-video (>= 0.19.0)
+Conflicts: folio-studio, folio-suite
+Replaces: folio-studio, folio-suite
+Filename: ./bpss_2.0.0_all.deb
+Size: 3648
+MD5sum: e88e3f97303304f6b80bc582093ff46e
+SHA1: 987978d4c3239d44cb6da40c3dec5d4f087d3247
+SHA256: 8b77c79a2f26f4ff5d0f43f9959157165379352317a66fd5a2203c08898bedc6
+Section: metapackages
+Priority: optional
+Description: Basic Productivity Software Suite
+ Installs the suite's apps together: Word Processor, Spreadsheet,
+ Presentations, Paint, 3D Modeler, Music Player and Video Editor.
+ Updates come from the suite's package source through the normal
+ Software Updater.
+
+Package: bpss-fonts
+Version: 1.0.0
+Architecture: all
+Maintainer: BPSS contributors
+Installed-Size: 5408
+Conflicts: folio-fonts
+Replaces: folio-fonts
+Filename: ./bpss-fonts_1.0.0_all.deb
+Size: 1743968
+MD5sum: 3ddb368d50e6d8d783a35814d033feed
+SHA1: a037e56da86eef0028bb107f061866abf69be5d3
+SHA256: a6fa369bde37ebe9de9569703f3534d6240e8c35660f92ed6e81d3c17886b09d
+Section: fonts
+Priority: optional
+Description: the fonts that ship with the suite
+ Carlito, Liberation Serif and Liberation Mono, in Latin, Greek and Cyrillic.
+ Every suite app on the portable base draws its documents from these, so a page
+ looks the same on any machine whatever else is installed. Installed under
+ /usr/share/bpss/fonts, where the apps look for them.
+
+Package: bpss-model
+Version: 2.11.0
+Architecture: amd64
+Maintainer: BPSS contributors
+Installed-Size: 4128
+Depends: libc6 (>= 2.35), libgcc-s1 (>= 3.0), libglu1-mesa | libglu1, libqt6core6 (>= 6.2.0), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.2.0), libqt6opengl6 (>= 6.1.2), libqt6openglwidgets6 (>= 6.1.2), libqt6printsupport6 (>= 6.1.2), libqt6svg6 (>= 6.2.0), libqt6widgets6 (>= 6.2.0), libqt6xml6 (>= 6.1.2), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4), qt6-qpa-plugins, fonts-crosextra-carlito
+Recommends: qt6-image-formats-plugins, qt6-wayland
+Conflicts: gable, folio-gable
+Replaces: gable, folio-gable
+Filename: ./bpss-model_2.11.0_amd64.deb
+Size: 1336292
+MD5sum: 34a6c0b312be75bc2e9d09753cb489e4
+SHA1: daf0136987d15dabe8d2e248d1efe0237ba30897
+SHA256: b5a62a91ffe710d973fefde4e51affaa971f968cb2fdfd4436419116eb579126
+Section: graphics
+Priority: optional
+Description: Native 3D modeler with push/pull, inference and components
+ A fast, keyboard-driven 3D modeler for Linux in the style of classic
+ push/pull modelers: sticky geometry with automatic faces,
+ inference snapping with axis locks, groups and components, solid tools,
+ follow me, section planes, sun shadows, scenes, styles, tags,
+ materials with textures, dimensions and text, match photo, drawing sheets
+ printed or saved as PDF, OBJ/STL/DAE/DXF import and export, 3DS, KMZ and
+ IFC import, and glTF/GLB and 3MF export.
+
+Package: bpss-music
+Version: 0.7.0
+Architecture: all
+Maintainer: BPSS contributors
+Installed-Size: 1180
 Depends: python3 (>= 3.10), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-libav, gstreamer1.0-gtk3, python3-mutagen, librsvg2-common
 Recommends: gstreamer1.0-plugins-ugly, gstreamer1.0-plugins-bad, mkvtoolnix, gir1.2-secret-1, gstreamer1.0-pulseaudio | gstreamer1.0-pipewire, wodim, genisoimage, eject, fonts-crosextra-carlito
-Filename: ./folio-chord_0.6.0_all.deb
-Size: 174408
-MD5sum: e287c10119722d8f07abd77021426331
-SHA1: 60b697d5e225d77c50c6b8a26a043f80e2cf5b57
-SHA256: 899b7940b42e8e7d40771caa6cc7cd968618a72a8dad62c79bf35426107829aa
+Conflicts: folio-chord
+Replaces: folio-chord
+Filename: ./bpss-music_0.7.0_all.deb
+Size: 175404
+MD5sum: 976358ccca9e346430f71d770f1c5c01
+SHA1: 0e23fd64b8114cf6afd558de1ba83df5e48c44b4
+SHA256: 4e0532e7b855633a5910e9c7c0ec922cf76019c273f80f0088356b84f31cad13
 Section: sound
 Priority: optional
 Description: music player for music, videos, internet radio and podcasts
- Folio Chord is a music player in the manner of the classic iTunes: a library
- of your music folders with the column browser, list, album list and grid
+ A music player with a library of your music folders with the column browser, list, album list and grid
  views, playlists and Smart Playlists, movies, TV shows and music videos, ratings, Get Info, the status display,
  Mini Player, equalizer and visualizer. Internet radio comes from the
  radio-browser.info directory, podcasts from Apple's public podcast directory
  or Podcast Index. Audio CDs can be imported (with track names from
- MusicBrainz) and playlists burned to disc. View > Look > Chordamp switches to
+ MusicBrainz) and playlists burned to disc. View > Look > Classic switches to
  a classic small-player look with skins. No account is needed.
 
-Package: folio-cork
-Version: 0.7.0
-Architecture: all
-Maintainer: Folio Studio <folio@localhost>
-Filename: ./folio-cork_0.7.0_all.deb
-Size: 944
-MD5sum: a741f81f02ece4e7bab48842fc9fe1c3
-SHA1: bedb490df8d803f9f1b509131678c57fff5ecdf6
-SHA256: 06ce64a117c2e4aff2b4265b6795ed55d7192b4b888ff63a85d8ac4ec036585b
-Section: oldlibs
-Priority: optional
-Description: Folio Cork has been discontinued
- Folio Cork is no longer part of Folio Studio. This empty package replaces it;
- it can be removed safely. Drawings saved on the computer are left alone.
-
-Package: folio-deliver
-Version: 0.13.0
-Architecture: all
-Maintainer: Folio Studio <folio@localhost>
-Depends: folio-show (>= 0.13.0)
-Filename: ./folio-deliver_0.13.0_all.deb
-Size: 988
-MD5sum: 4eb7a30e4630141fc06d3fee490979a0
-SHA1: 0227485f792f420076eef795f1898cd698f6802b
-SHA256: 5b1736dd4b148d05f2527b4cfa57f13184828ffbf05366675ba7a2df3164fae2
-Section: oldlibs
-Priority: optional
-Description: transitional package for Folio Show
- Folio Deliver has been renamed Folio Show. This package moves existing
- installations over to folio-show and can be removed afterwards.
-
-Package: folio-draw
-Version: 1.15.1
+Package: bpss-paint
+Version: 1.16.0
 Architecture: amd64
-Maintainer: Folio Studio <folio@localhost>
-Installed-Size: 15572
-Depends: libc6 (>= 2.35), libgcc-s1, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxcb1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, folio-fonts
+Maintainer: BPSS contributors
+Installed-Size: 15596
+Depends: libc6 (>= 2.35), libgcc-s1, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxcb1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, bpss-fonts
 Recommends: cups-client, xdg-utils, fonts-dejavu-core, wl-clipboard, xclip, sane-utils, ffmpeg
-Filename: ./folio-draw_1.15.1_amd64.deb
-Size: 4974408
-MD5sum: fc34d70c2a8128f28dfea00c24f4d753
-SHA1: dffa4785b38fc1abcf397f310b5764cfafc54e7d
-SHA256: 4729e9ef76677a880aacda4499842511b4f22737e2384daf0936b6e2f92bc84f
+Conflicts: folio-draw
+Replaces: folio-draw
+Filename: ./bpss-paint_1.16.0_amd64.deb
+Size: 4984044
+MD5sum: 76e11a69049995f60c21243297368e87
+SHA1: 4b56ad2bd95a2f2605ebe08fc4dbeaa1ea82cff1
+SHA256: ae9a6513bfb4ddb1bfde6cc9123f13adff45ffc39fb44b2acfbf6ba6ae961744
 Section: graphics
 Priority: optional
 Description: pictures, with layers and machine embroidery
- Folio Draw is a quick, uncluttered picture editor in the spirit of the classic
+ Paint is a quick, uncluttered picture editor in the spirit of the classic
  desktop paint program: pencil, brushes, shapes, text, fill, selections, crop,
  resize and rotate, plus layers, blend modes and real transparency. It opens
  and saves PNG, JPEG, BMP, GIF, WebP, TIFF, Windows icons, Photoshop PSD and
@@ -79,224 +116,98 @@ Description: pictures, with layers and machine embroidery
  XXX or PEC. Every codec and the embroidery planner are its own, with no image
  library. Everything stays on this computer.
 
-Package: folio-fonts
-Version: 1.0.0-1
-Architecture: all
-Maintainer: Folio Studio <folio@localhost>
-Installed-Size: 5404
-Breaks: folio-cork (<< 0.3.1)
-Replaces: folio-cork (<< 0.3.1)
-Filename: ./folio-fonts_1.0.0-1_all.deb
-Size: 1742852
-MD5sum: 54c55677ae46216ca9c20fad0736da00
-SHA1: 8577b6f714d34d0af4e0c635da4e704380e61a74
-SHA256: 32307bd4670313d2740d273fdfaea13c0802757417846189aa42623736352e67
-Section: fonts
-Priority: optional
-Description: the fonts that ship with Folio
- Carlito, Liberation Serif and Liberation Mono, in Latin, Greek and Cyrillic.
- Every Folio app on the portable base draws its documents from these, so a page
- looks the same on any machine whatever else is installed. Installed under
- /usr/share/folio/fonts, where the apps look for them.
-
-Package: folio-gable
-Version: 2.10.1
+Package: bpss-sheet
+Version: 0.25.0
 Architecture: amd64
-Maintainer: Folio Studio <folio@localhost>
-Installed-Size: 4112
-Depends: libc6 (>= 2.35), libgcc-s1 (>= 3.0), libglu1-mesa | libglu1, libqt6core6 (>= 6.2.0), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.2.0), libqt6opengl6 (>= 6.1.2), libqt6openglwidgets6 (>= 6.1.2), libqt6printsupport6 (>= 6.1.2), libqt6svg6 (>= 6.2.0), libqt6widgets6 (>= 6.2.0), libqt6xml6 (>= 6.1.2), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4), qt6-qpa-plugins, fonts-crosextra-carlito
-Recommends: qt6-image-formats-plugins, qt6-wayland
-Conflicts: gable
-Replaces: gable
-Filename: ./folio-gable_2.10.1_amd64.deb
-Size: 1334644
-MD5sum: 92feea2484f3f21019c42bc827c46819
-SHA1: a47ca0382cb16e7ce417631dc713ba07992e25d5
-SHA256: 28dc295dab91b4e362ce4472bdc9cec0399c67b071b34df83a44e4f576b906c5
-Section: graphics
-Priority: optional
-Description: Native 3D modeler with push/pull, inference and components
- Folio Gable is a fast, keyboard-driven 3D modeler for Linux in the style of
- classic push/pull modelers: sticky geometry with automatic faces,
- inference snapping with axis locks, groups and components, solid tools,
- follow me, section planes, sun shadows, scenes, styles, tags,
- materials with textures, dimensions and text, match photo, drawing sheets
- printed or saved as PDF, OBJ/STL/DAE/DXF import and export, 3DS, KMZ and
- IFC import, and glTF/GLB and 3MF export.
-
-Package: folio-page
-Version: 2.40.1
-Architecture: amd64
-Maintainer: Folio Studio <folio@localhost>
-Installed-Size: 23996
-Depends: python3 (>= 3.10), libc6 (>= 2.34), libcairo2, libfreetype6, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-poppler-0.18, python3-enchant, python3-pil, librsvg2-common, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation
-Recommends: hunspell-en-us | hunspell-dictionary, mythes-en-us, hyphen-en-us, cups-client, xdg-utils, fonts-dejavu-extra, fonts-lmodern, python3-speechd, speech-dispatcher, espeak-ng
-Suggests: libreoffice-writer
-Breaks: folio-writer (<< 2.33.0)
-Replaces: folio-writer (<< 2.33.0)
-Filename: ./folio-page_2.40.1_amd64.deb
-Size: 7615460
-MD5sum: 19f37ce268fdf005d4cde6f169a8300a
-SHA1: 583b40f05e47f7c9a4960e72f0753038693c3f51
-SHA256: 2d338ab6a1f20297b098a528b147925e66ede28a7d04c5b08c851f0d043d9260
+Maintainer: BPSS contributors
+Installed-Size: 4604
+Depends: python3 (>= 3.10), libc6 (>= 2.34), libcairo2, libpango-1.0-0, libpangocairo-1.0-0, libglib2.0-0, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-poppler-0.18, librsvg2-common, python3-cryptography, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation
+Recommends: xdg-utils, python3-pyodbc, unixodbc, libhunspell-1.7-0, hunspell-en-us | hunspell-dictionary, mythes-en-us | mythes-thesaurus
+Suggests: libreoffice-calc-nogui | libreoffice-calc
+Conflicts: folio-sheet, folio-sheets
+Replaces: folio-sheet, folio-sheets
+Filename: ./bpss-sheet_0.25.0_amd64.deb
+Size: 4211544
+MD5sum: 99717d68ee289d7a5816249256fb76f5
+SHA1: b5801730528071310ce91b0271929b5d04fbee39
+SHA256: 2749874c9b198d830b3617c396c320a63c019861d236797379a44c5acf0cd37e
 Section: editors
 Priority: optional
-Description: ribbon word processor (formerly Folio Writer)
- Folio Page is a word processor with a ribbon interface, KeyTips, a File
- view, the standard desktop word-processor keyboard shortcuts, a linear-format
- equation editor and .docx as its native format.
+Description: spreadsheet with a ribbon, .xlsx as its native format
+ A spreadsheet with a ribbon interface, KeyTips, a File view and the usual
+ desktop spreadsheet keyboard shortcuts. It opens and saves .xlsx and keeps
+ it lossless: whatever it doesn't understand is saved back untouched.
 
-Package: folio-post
-Version: 0.7.0
-Architecture: all
-Maintainer: Folio Studio <folio@localhost>
-Filename: ./folio-post_0.7.0_all.deb
-Size: 956
-MD5sum: 6754c59de385ce3be0eb3d7f724d85fc
-SHA1: 80d0a046b4316a8c68d5c9e6b48df7be54ab2d3b
-SHA256: 46109c969ef613b232729dc326d52f00d5dbb181d7494a120d9bbae5013632b1
-Section: oldlibs
+Package: bpss-slides
+Version: 0.14.0
+Architecture: amd64
+Maintainer: BPSS contributors
+Installed-Size: 18456
+Depends: python3 (>= 3.10), libc6 (>= 2.34), libcairo2, libfreetype6, libpango-1.0-0, libpangocairo-1.0-0, libglib2.0-0, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, librsvg2-common, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation, python3-cryptography, python3-shapely, fontconfig
+Recommends: xdg-utils, python3-enchant, hunspell-en-us | hunspell-dictionary, mythes-en-us | mythes-dictionary, bpss-video | ffmpeg, gir1.2-gstreamer-1.0, gstreamer1.0-gtk3, gstreamer1.0-plugins-good, gstreamer1.0-libav
+Suggests: libreoffice-impress-nogui | libreoffice-impress
+Conflicts: folio-show, folio-deliver
+Replaces: folio-show, folio-deliver
+Filename: ./bpss-slides_0.14.0_amd64.deb
+Size: 4755748
+MD5sum: ef63ce2eafa80fe86bfcf213f6bc5cda
+SHA1: d19f651b3ba901d713c7dc441ab20b50917f2255
+SHA256: 454e1683237af58049a9790fd7b888fca9c07991ed5dd5e612af8a084f2d1c6a
+Section: editors
 Priority: optional
-Description: Folio Post has been discontinued
- Folio Post is no longer part of Folio Studio. This empty package replaces it;
- it can be removed safely. Mail and settings kept on the computer are left alone.
+Description: presentation program
+ Presentations is a presentation program with a ribbon interface, KeyTips,
+ a File view, Slide Show and Presenter View, the standard desktop
+ presentation keyboard shortcuts and .pptx as its native format, kept
+ lossless: whatever it doesn't understand is saved back untouched.
+ .
+ Part of the Basic Productivity Software Suite.
 
-Package: folio-reel
-Version: 0.18.2
+Package: bpss-video
+Version: 0.19.0
 Architecture: all
-Maintainer: Folio Studio <folio@localhost>
-Installed-Size: 4176
+Maintainer: BPSS contributors
+Installed-Size: 4180
 Depends: python3 (>= 3.10), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gir1.2-ges-1.0, python3-gst-1.0, python3-numpy, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-libav, gstreamer1.0-gtk3, gstreamer1.0-x, librsvg2-common, libx11-6, ffmpeg
 Recommends: gstreamer1.0-pulseaudio | gstreamer1.0-pipewire, gstreamer1.0-pipewire, xdg-desktop-portal, xdg-utils
-Filename: ./folio-reel_0.18.2_all.deb
-Size: 2812180
-MD5sum: 4068a8efaab3d2f46c6a24b29dbd86cb
-SHA1: f6903bcb4245ed6afe944aaa82768a8991175cb2
-SHA256: f5c56bfa2f4db3830514b40f7f8d704bcb840b7cfe33b9dc097e857760f57301
+Conflicts: folio-reel
+Replaces: folio-reel
+Filename: ./bpss-video_0.19.0_all.deb
+Size: 2813820
+MD5sum: 8f3ce7fd1263e1ad712c67a64e1b090e
+SHA1: 9ee3919acede152038b06303829d4f48de538341
+SHA256: 0552ae9e220b206d06eca882d9035880de51c74bd4ce08adbe4d865ec07f10b9
 Section: video
 Priority: optional
-Description: ribbon video editor
- Folio Reel is a video editor with a ribbon interface, KeyTips and ScreenTips:
+Description: video editor
+ Video Editor is a video editor with a ribbon interface, KeyTips and ScreenTips:
  a media bin, a timeline with titles, video, audio and music tracks, trimming,
  splitting and ripple delete with snapping, crossfades and wipes, colour,
  speed, crop and pan-and-zoom, steadying a shaky clip and straightening a
  bent lens, titles and captions, a music bed that dips under speech,
  voice-over, screen and camera recording, and MP4 or WebM export at 720p,
  1080p and 4K. Everything stays on this computer.
-
-Package: folio-sheet
-Version: 0.24.0
-Architecture: amd64
-Maintainer: Folio Studio <folio@localhost>
-Installed-Size: 4604
-Depends: python3 (>= 3.10), libc6 (>= 2.34), libcairo2, libpango-1.0-0, libpangocairo-1.0-0, libglib2.0-0, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-poppler-0.18, librsvg2-common, python3-cryptography, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation
-Recommends: xdg-utils, python3-pyodbc, unixodbc, libhunspell-1.7-0, hunspell-en-us | hunspell-dictionary, mythes-en-us | mythes-thesaurus
-Suggests: libreoffice-calc-nogui | libreoffice-calc
-Breaks: folio-sheets (<< 0.19.0)
-Replaces: folio-sheets (<< 0.19.0)
-Filename: ./folio-sheet_0.24.0_amd64.deb
-Size: 4209928
-MD5sum: c9d83e9cbbb1ec68f0933a9ce48e8721
-SHA1: 7cda3ea0c25295a803d10f272549b6df7327f805
-SHA256: 6cd205ba5630181089f7d4fc3d0a87148d7af13766a8741e7bc3bb7ee2f77bf8
-Section: editors
-Priority: optional
-Description: ribbon spreadsheet
- Folio Sheet is a spreadsheet with a ribbon interface, KeyTips, a File
- view, the standard desktop spreadsheet keyboard shortcuts and .xlsx as its
- native format, kept lossless: whatever it doesn't understand is saved
- back untouched.
  .
- Folio Sheet was called Folio Sheets before 0.19; the folio-sheets command still
- starts it.
+ Part of the Basic Productivity Software Suite.
 
-Package: folio-sheets
-Version: 0.24.0
-Architecture: all
-Maintainer: Folio Studio <folio@localhost>
-Depends: folio-sheet (>= 0.24.0)
-Filename: ./folio-sheets_0.24.0_all.deb
-Size: 1360
-MD5sum: ac56e0f473aab2e54806170412866819
-SHA1: d674e439ac0b04fa70ecc6be345981e5bed6e270
-SHA256: 68cad075b14fc770996799897db6208f25a74c9650fb9cc9a2930245fcdf57ba
-Section: oldlibs
-Priority: optional
-Description: transitional package: Folio Sheets is now Folio Sheet
- Folio Sheets was renamed Folio Sheet. This package moves an installed Folio
- Sheets over to folio-sheet and can be removed afterwards.
-
-Package: folio-show
-Version: 0.13.0
+Package: bpss-writer
+Version: 2.41.0
 Architecture: amd64
-Maintainer: Folio Studio <folio@localhost>
-Installed-Size: 18464
-Depends: python3 (>= 3.10), libc6 (>= 2.34), libcairo2, libfreetype6, libpango-1.0-0, libpangocairo-1.0-0, libglib2.0-0, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, librsvg2-common, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation, python3-cryptography, python3-shapely, fontconfig
-Recommends: xdg-utils, python3-enchant, hunspell-en-us | hunspell-dictionary, mythes-en-us | mythes-dictionary, folio-reel | ffmpeg, gir1.2-gstreamer-1.0, gstreamer1.0-gtk3, gstreamer1.0-plugins-good, gstreamer1.0-libav
-Suggests: folio-post, libreoffice-impress-nogui | libreoffice-impress
-Breaks: folio-deliver (<< 0.9.0)
-Replaces: folio-deliver (<< 0.9.0)
-Filename: ./folio-show_0.13.0_amd64.deb
-Size: 4754912
-MD5sum: 27f021ae61857026f8bbe44efa0f127b
-SHA1: 995857309967ee385db35dd84ba7263a363b5395
-SHA256: 9748d8071e0d425bda321aec41674515fb3da81f69f35899862571da6eb73c19
+Maintainer: BPSS contributors
+Installed-Size: 23968
+Depends: python3 (>= 3.10), libc6 (>= 2.34), libcairo2, libfreetype6, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-poppler-0.18, python3-enchant, python3-pil, librsvg2-common, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation
+Recommends: hunspell-en-us | hunspell-dictionary, mythes-en-us, hyphen-en-us, cups-client, xdg-utils, fonts-dejavu-extra, fonts-lmodern, python3-speechd, speech-dispatcher, espeak-ng
+Conflicts: folio-page, folio-writer
+Replaces: folio-page, folio-writer
+Filename: ./bpss-writer_2.41.0_amd64.deb
+Size: 7621680
+MD5sum: 4f36af55e6f777b3999b7cd5b67a8969
+SHA1: f5d707fb1890368c5627e9d5444a8b5f97410efe
+SHA256: 538fd0abd97c1f1e0fdddc437d0341972403988244ef96ba51494a04bd35a208
 Section: editors
 Priority: optional
-Description: ribbon presentation program
- Folio Show (formerly Folio Deliver) is a presentation program with a ribbon interface, KeyTips,
- a File view, Slide Show and Presenter View, the standard desktop
- presentation keyboard shortcuts and .pptx as its native format, kept
- lossless: whatever it doesn't understand is saved back untouched.
-
-Package: folio-studio
-Version: 1.30.0
-Architecture: all
-Maintainer: Folio Studio <folio@localhost>
-Depends: folio-fonts (>= 1.0.0-1), folio-page (>= 2.40.1), folio-sheet (>= 0.24.0), folio-show (>= 0.13.0), folio-draw (>= 1.15.1), folio-gable (>= 2.10.1), folio-chord (>= 0.6.0), folio-reel (>= 0.18.2)
-Breaks: folio-suite (<< 1.30.0)
-Filename: ./folio-studio_1.30.0_all.deb
-Size: 3940
-MD5sum: ce0270023ef7346e0eed78beaab6311e
-SHA1: 6602e7a1a8b5b701ec25f0f4e5136cb8c0dee329
-SHA256: be468b8ff76ff616e45fbc35197218f70d1d87f93a6a0aec2a605a56e81f84c2
-Section: metapackages
-Priority: optional
-Description: Folio Studio: Page, Sheet, Show, Draw, Gable, Chord and Reel
- Installs the Folio apps together: Folio Page (word processor), Folio Sheet
- (spreadsheet), Folio Show (presentations), Folio Draw (pictures), Folio
- Gable (3D modelling), Folio Chord (music, radio and podcasts) and Folio Reel
- (video editing). Updates come from the Folio Studio package source through
- the normal Software Updater.
-
-Package: folio-suite
-Version: 1.30.0
-Architecture: all
-Maintainer: Folio Studio <folio@localhost>
-Depends: folio-studio (>= 1.30.0)
-Filename: ./folio-suite_1.30.0_all.deb
-Size: 3412
-MD5sum: 8b7c08de54260d1d107d3cd921fbb953
-SHA1: 240560ce871d3b5eb725be01c7d818fce8336928
-SHA256: 2e39dc46424d00d6159ad6fa37b89958641f17f5d57dddcaa2792f8b1cce29e0
-Section: metapackages
-Priority: optional
-Description: transitional package: Folio Suite is now Folio Studio
- This package can be removed safely.
-
-Package: folio-writer
-Version: 2.40.1
-Architecture: all
-Maintainer: Folio Studio <folio@localhost>
-Depends: folio-page (>= 2.40.1)
-Filename: ./folio-writer_2.40.1_all.deb
-Size: 1624
-MD5sum: 6778b0bae26338821fb59bffcf354574
-SHA1: f98374d809c974d7eb6d33b8d08e96621e8950a4
-SHA256: c970ec5db8c4ca6b499fd0d093322fbcb962777fb2caac96411af60ae7bf8816
-Section: oldlibs
-Priority: optional
-Description: transitional package: Folio Writer is now Folio Page
- Folio Writer was renamed Folio Page. This empty package installs folio-page;
- it can be removed afterwards.
+Description: word processor with a ribbon, .docx as its native format
+ A word processor with a ribbon interface, KeyTips, a File view, the usual
+ desktop word-processor keyboard shortcuts and a linear-format equation
+ editor. It opens and saves .docx, and opens .doc, .rtf and .odt files.
 
