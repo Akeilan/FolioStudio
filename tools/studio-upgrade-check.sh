@@ -38,7 +38,7 @@ judge() {   # how: every package installed is at the new version; discontinued o
     fi
   done < $U/want.txt
   studio=$(dpkg-query -W -f="\${Version}" bpss 2>/dev/null)
-  echo "$1: bpss $studio, $(ls /usr/share/applications | grep -c "^org.bpss") app menu entries"
+  echo "$1: bpss $studio, $(ls /usr/share/applications | grep -c -e "^org.bpss" -e "^bpss-") app menu entries"
 }
 clean() { sh $U/new.run --remove >/dev/null 2>&1; sh $U/old.run --remove >/dev/null 2>&1; }
 # (a) the Software Updater
