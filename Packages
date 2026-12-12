@@ -1,15 +1,15 @@
 Package: bpss
-Version: 2.0.1
+Version: 2.0.2
 Architecture: all
 Maintainer: BPSS contributors
-Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.41.0), bpss-sheet (>= 0.25.0), bpss-slides (>= 0.14.0), bpss-paint (>= 1.16.0), bpss-model (>= 2.11.0), bpss-music (>= 0.7.0), bpss-video (>= 0.20.0)
+Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.41.0), bpss-sheet (>= 0.25.0), bpss-slides (>= 0.14.0), bpss-paint (>= 1.16.0), bpss-model (>= 2.11.0), bpss-music (>= 0.7.0), bpss-video (>= 0.21.0)
 Conflicts: folio-studio, folio-suite
 Replaces: folio-studio, folio-suite
-Filename: ./bpss_2.0.1_all.deb
+Filename: ./bpss_2.0.2_all.deb
 Size: 3648
-MD5sum: 98ed02cc3a15a079090f4e9ce213cbef
-SHA1: f2cfdc13272985fb3034e125597d38db95cf4eec
-SHA256: e1c786c3fdeb75177f6848108bd1ec3bd39ec627e4cb933a46fef5471324816d
+MD5sum: 817012bc10648247d4b46e0841e8a4cb
+SHA1: 4d5e1b408dc7be5559aa573ab8c08620d3fed50f
+SHA256: e1e449ece97b10805d6bce870c422bab4c3bd40b7f0919a27a05bac0e6972fc9
 Section: metapackages
 Priority: optional
 Description: Basic Productivity Software Suite
@@ -164,19 +164,19 @@ Description: presentation program
  Part of the Basic Productivity Software Suite.
 
 Package: bpss-video
-Version: 0.20.0
+Version: 0.21.0
 Architecture: all
 Maintainer: BPSS contributors
-Installed-Size: 4184
+Installed-Size: 4196
 Depends: python3 (>= 3.10), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gir1.2-ges-1.0, python3-gst-1.0, python3-numpy, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-libav, gstreamer1.0-gtk3, gstreamer1.0-x, librsvg2-common, libx11-6, ffmpeg
 Recommends: gstreamer1.0-pulseaudio | gstreamer1.0-pipewire, gstreamer1.0-pipewire, xdg-desktop-portal, xdg-utils
 Conflicts: folio-reel
 Replaces: folio-reel
-Filename: ./bpss-video_0.20.0_all.deb
-Size: 2814916
-MD5sum: 47b18af7256a42c07b525ef5cb7243fc
-SHA1: 37a8f74fc0777ca22f8ea714e13ee7960aafd089
-SHA256: a5acf118da79fc3641795ac5236fd88c8e1c06d412b5bc7bd0781a1b6648f920
+Filename: ./bpss-video_0.21.0_all.deb
+Size: 2817196
+MD5sum: a8369c64b87d13dfbc79c031b4e184a7
+SHA1: 3186bcc730fbc8dbb1b360e9a358959c7c15a537
+SHA256: 7b320616ed6940b8fc47aa4c637562b4bf2ddd6437eeb2dfd4756d9f44cc2fa7
 Section: video
 Priority: optional
 Description: video editor
